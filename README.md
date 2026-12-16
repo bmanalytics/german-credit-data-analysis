@@ -1,65 +1,96 @@
 
-
 # German Credit Data Analysis
 
-# Exploratory Data Analysis with Python and Power BI
+## Exploratory Data Analysis, Predictive Modeling and Statistical Inference with Python and Power BI
 
+### 1. Project Overview
 
-**1. Project Overview**
+This project presents a comprehensive analysis of the German Credit dataset, originally provided by the UCI Machine Learning Repository.
 
-This project presents an Exploratory Data Analysis (EDA) of the German Credit dataset, originally provided by the UCI Machine Learning Repository.
+The objective is to investigate customer characteristics, identify patterns associated with credit risk, and develop a predictive model to classify creditworthiness.
 
-The objective is to investigate customer characteristics and identify patterns and associations related to credit risk.
+The project is organized into two main stages:
 
-**2. Dataset**
+- **Part I – Exploratory Data Analysis (EDA)**
+- **Part II – Predictive Modeling and Statistical Inference**
 
-1,000 observations
+### 2. Dataset
 
-20 explanatory variables
+- 1,000 observations
+- 20 explanatory variables
+- 1 target variable
+- No missing values
 
-1 target variable
+The target variable represents credit classification:
 
-No missing values
+- 0 – Good credit
+- 1 – Bad credit
 
-**3. Tools and Technologies**
+### 3. Tools and Technologies
 
-Python
+- Python
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Scikit-learn
+- Statsmodels
+- Statistical Analysis
+- Logistic Regression
+- Power BI
 
-Pandas and NumPy
+### 4. Methodology
 
-Matplotlib and Seaborn
+**Part I – Exploratory Data Analysis**
 
-Statistical Analysis
+- Data cleaning and preparation
+- Descriptive statistics
+- Univariate and bivariate analysis
+- Correlation analysis
+- Cramér's V association analysis
+- Data visualization using Power BI
 
-Power BI
+**Part II – Predictive Modeling and Statistical Inference**
 
-**4. Methodology**
+- Data preprocessing and feature encoding
+- Standardization of numerical variables
+- Stratified train-test split
+- Logistic Regression with class weighting
+- Model evaluation using a confusion matrix
+- Accuracy, precision, recall and F1-score
+- ROC curve and AUC
+- Statistical inference using Statsmodels
+- Likelihood Ratio Test and Wald tests
+- Odds Ratio interpretation
 
-Data cleaning and preparation
+### 5. Predictive Model – Main Results
 
-Descriptive statistics
+The Logistic Regression model achieved the following results on the test dataset:
 
-Univariate and bivariate analysis
+| Metric | Result |
+|---|---:|
+| Accuracy | 76.00% |
+| Precision | 88.33% |
+| Recall | 75.71% |
+| F1-score | 81.54% |
+| ROC-AUC | 83.57% |
 
-Correlation analysis
+The inferential analysis also identified statistically significant explanatory variables associated with credit classification.
 
-Cramér's V association analysis
+These results illustrate the potential of statistical modeling and machine learning techniques for credit risk analysis.
 
-Data visualization using Power BI
+### 6. Project Files
 
-**5. Main Findings**
+- `German_Credit_Portugues.ipynb` – Part I: Exploratory Data Analysis.
+- `German_Credit_Parte_II_Modelagem_Preditiva.ipynb` – Part II: Predictive Modeling and Statistical Inference.
+- `Projeto1_German_Credit.pdf` – Complete project report, including statistical analysis and Power BI visualizations.
 
-The exploratory analysis identified relevant associations between credit classification and variables such as checking account status, credit history, savings account status and credit purpose.
+### 7. Conclusion
 
-**6. Project Files**
+This project integrates exploratory data analysis, statistical inference and predictive modeling to investigate credit risk.
 
-German_Credit_Portugues.ipynb – Python notebook containing the analysis.
-Projeto1_German_Credit.pdf – Complete project report, including Power BI visualizations.
+The results demonstrate the application of statistical methods and Python tools to a practical data analysis problem.
 
-**7. Next Steps**
+### Author
 
-The next stage will focus on predictive modeling using Logistic Regression for credit risk classification.
-
-**Author: Blanca Rosa Maquera Sosa**
+**Blanca Rosa Maquera Sosa**
 
 **BM Analytics**
